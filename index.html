@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>賴一予｜曉大人設計工作室</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Noto Sans TC', sans-serif;
+    background: #f7f7f5;
+    color: #333;
+}
+
+/* 整體容器 */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* 卡片 */
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Logo */
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.logo img {
+    height: 60px;
+}
+
+/* 頭像 */
+.profile {
+    text-align: center;
+}
+.profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #FFDD55;
+}
+
+/* 名稱 */
+.name {
+    text-align: center;
+    margin-top: 15px;
+}
+.name h1 {
+    margin: 10px 0 5px;
+    font-size: 28px;
+}
+.name p {
+    margin: 0;
+    font-size: 18px;
+    color: #666;
+}
+
+/* 聯絡資訊 */
+.contact {
+    text-align: center;
+    margin: 25px 0;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* 按鈕 */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    background: #33CCFF;
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.button.yellow {
+    background: #FFDD55;
+    color: #333;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* QR Code */
+.qrcode {
+    text-align: center;
+    margin-top: 30px;
+}
+.qrcode img {
+    width: 140px;
+}
+
+/* 分隔線 */
+.divider {
+    height: 1px;
+    background: #eee;
+    margin: 30px 0;
+}
+
+/* RWD */
+@media (max-width: 600px) {
+    .card {
+        padding: 25px;
+    }
+
+    .name h1 {
+        font-size: 24px;
+    }
+
+    .name p {
+        font-size: 16px;
+    }
+
+    .button {
+        width: 100%;
+        text-align: center;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <!-- Logo -->
+        <div class="logo">
+            <img src="logo.png" alt="公司Logo">
+        </div>
+
+        <!-- 頭像 -->
+        <div class="profile">
+            <img src="profile.jpg" alt="個人頭像">
+        </div>
+
+        <!-- 基本資訊 -->
+        <div class="name">
+            <h1>賴一予</h1>
+            <p>負責人 / 設計師</p>
+            <p>曉大人設計工作室</p>
+        </div>
+
+        <div class="contact">
+            📞 0934-567-890<br>
+            ✉️ yiyulailai@gmail.com
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- CTA -->
+        <div class="buttons">
+            <a href="#" class="button">加入 LINE</a>
+            <a href="#" class="button yellow">查看作品集</a>
+            <a href="#" class="button">Facebook</a>
+            <a href="#" class="button">Instagram</a>
+            <a href="#" class="button">LinkedIn</a>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- 加值資訊 -->
+        <div class="buttons">
+            <a href="#" class="button yellow">部落格</a>
+            <a href="#" class="button">專案案例</a>
+        </div>
+
+        <!-- QR Code -->
+        <div class="qrcode">
+            <img src="qrcode.png" alt="QR Code">
+            <p>掃描快速聯絡</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
